@@ -1,0 +1,49 @@
+{
+  "agent_version": "0.1.1",
+  "batch_id": "33333333-3333-4333-8333-333333333333",
+  "boot_id": "22222222-2222-4222-8222-222222222222",
+  "generation": 1,
+  "health": {
+    "dropped": 0,
+    "errors": [],
+    "queue_depth": 0
+  },
+  "installation_id": "11111111-1111-4111-8111-111111111111",
+  "node_id": "example-node",
+  "observed_at": "2026-12-01T00:00:00+00:00",
+  "samples": [
+    {
+      "generation": "d44f19888889642dbf7c23185b5dcfe82dc8dbbebdd2f6f5f3e169ed2132520f",
+      "metric_id": "host.cpu.utilization_pct",
+      "subject_id": "system",
+      "value": 12.5
+    },
+    {
+      "generation": "d44f19888889642dbf7c23185b5dcfe82dc8dbbebdd2f6f5f3e169ed2132520f",
+      "metric_id": "host.memory.total_bytes",
+      "subject_id": "system",
+      "value": 2147483648
+    },
+    {
+      "generation": "d44f19888889642dbf7c23185b5dcfe82dc8dbbebdd2f6f5f3e169ed2132520f",
+      "metric_id": "host.memory.used_bytes",
+      "subject_id": "system",
+      "value": 536870912
+    },
+    {
+      "generation": "ca922a0e8251705c5cb14bda7e2b4ad4330d7ffbba57cc2a7e1e5141ff625bff",
+      "metric_id": "service.up",
+      "subject_id": "nodecore-agent.service",
+      "value": 1
+    }
+  ],
+  "schema_version": 1,
+  "sequence": 1,
+  "signals": [
+    "health",
+    "services"
+  ],
+  "versions": {
+    "nodecore-agent.service": "0.1.1"
+  }
+}
